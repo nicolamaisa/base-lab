@@ -135,6 +135,7 @@ recoverable without requiring a live WebSocket connection.
 │   ├── web/                    # React application
 │   └── worker/                 # BullMQ consumers, reconcilers, and tests
 ├── docs/
+│   ├── NODE_SERVICE_CONVENTIONS.md # Shared conventions for Node.js services
 │   └── screenshots/            # Product screenshots used by the README
 ├── infra/
 │   ├── db/                     # Init scripts, migration runner, and schema
