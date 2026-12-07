@@ -12,7 +12,7 @@ The project is intentionally small enough to understand in one sitting, while
 still demonstrating service boundaries, background processing, persistent job
 state, runtime validation, authentication, and provider abstraction.
 
-**[Product tour](#product-tour) · [Architecture](#architecture) · [Quick start](#quick-start) · [Tests](#tests-and-quality-gates)**
+**[Product tour](#product-tour) · [Architecture](#architecture) · [Engineering conventions](./docs/NODE_SERVICE_CONVENTIONS.md) · [Quick start](#quick-start) · [Tests](#tests-and-quality-gates)**
 
 ## Product tour
 
